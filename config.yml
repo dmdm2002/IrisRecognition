@@ -1,0 +1,27 @@
+# Data
+label: ['A', 'B']
+image_size: 224
+
+# PATH
+tr_dataset_path: ""
+te_dataset_path: ""
+enrolled_dataset_path: ""
+
+ckp_path: ""
+log_path: ""
+
+# Train
+seed: 1004
+device: "cuda"
+batch_size: 8
+use_bnn: True
+
+num_epochs: 30
+lr: 1e-4
+
+do_ckp_save: True
+do_ckp_load: False
+do_print: True
+do_logging: True
+do_logging_tensorboard: True
+do_logging_txt: True
